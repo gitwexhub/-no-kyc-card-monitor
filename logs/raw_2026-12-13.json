@@ -1,0 +1,91 @@
+[
+  {
+    "source_platform": "Web (https://rivocard.com \u203a Security & Compliance)",
+    "source_url": "https://rivocard.com/anonymous-debit-card/",
+    "card_name": "Rivocard Card",
+    "card_type": "Debit",
+    "company_name": "Rivocard",
+    "company_website": "https://rivocard.com",
+    "notes": "A fully anonymous Visa or Mastercard debit card A. No ID, no limits, no checks Very low limits, or a scam",
+    "terms_conditions_url": "https://rivocard.com/terms-of-service/",
+    "privacy_policy_url": "https://rivocard.com/privacy-policy/",
+    "date_found": "2026-12-13"
+  },
+  {
+    "source_platform": "Web (https://cryptoslate.com \u203a News \u203a Payments)",
+    "source_url": "https://cryptoslate.com/stablecoins-bypass-visa-winning-crypto-card-payments/",
+    "card_name": "Cryptoslate Card",
+    "card_type": "Credit",
+    "company_name": "Cryptoslate",
+    "company_website": "https://cryptoslate.com",
+    "notes": "What Visa lacked was a way to tap into crypto-native wallet balances without forcing users out of their familiar UX or merchants to accept new ...",
+    "terms_conditions_url": "https://cryptoslate.com/",
+    "privacy_policy_url": "https://cryptoslate.com/privacy-policy/",
+    "date_found": "2026-12-13"
+  },
+  {
+    "source_platform": "App Store",
+    "source_url": "https://apps.apple.com/ci/app/cheapest-visa-cards-bitsika/id1478570397?l=en-GB&platform=watch",
+    "card_name": "",
+    "card_type": "Debit/Virtual",
+    "company_name": "",
+    "company_website": "https://apps.apple.com",
+    "notes": "No ID or KYC Needed to Get Started. With Bitsika, you don't need to submit an ID or complete any KYC verification to create or top up your virtual Visa debit ...",
+    "app_store_link": "https://apps.apple.com/us/iphone/today",
+    "terms_conditions_url": "https://www.apple.com/legal/internet-services/",
+    "privacy_policy_url": "https://www.apple.com/legal/privacy/data/en/app-store/",
+    "date_found": "2026-12-13"
+  },
+  {
+    "source_platform": "App Store",
+    "source_url": "https://apps.apple.com/us/app/coin-wallet-buy-sell-crypto/id980719434",
+    "card_name": "\u00e2\u0080\u008eCoin Wallet: Buy &amp; Sell Crypto App",
+    "card_type": "Unknown",
+    "company_name": "Developer Response",
+    "company_website": "https://apps.apple.com",
+    "notes": "Pay with Visa, Mastercard, No KYC options available. Send, Receive & Swap Send and receive any supported cryptocurrency instantly. keep your funds safe.",
+    "app_store_link": "https://apps.apple.com/us/iphone/today",
+    "terms_conditions_url": "https://www.apple.com/legal/internet-services/",
+    "privacy_policy_url": "https://www.apple.com/legal/privacy/data/en/app-store/",
+    "date_found": "2026-12-13"
+  },
+  {
+    "source_platform": "App Store",
+    "source_url": "https://apps.apple.com/ee/app/icard-beyond-a-wallet/id1322347923",
+    "card_name": "\u00e2\u0080\u008eiCard \u00e2\u0080\u0093 beyond a wallet App",
+    "card_type": "Virtual",
+    "company_name": "Developer Response",
+    "company_website": "https://apps.apple.com",
+    "notes": "With iCard you get a free account, 2 free virtual cards \u2013 Mastercard and Visa, and a free plastic Visa card. KYC requirements and procedure is more complicated ...",
+    "app_store_link": "https://apps.apple.com/us/iphone/today",
+    "terms_conditions_url": "https://www.apple.com/legal/internet-services/",
+    "privacy_policy_url": "https://www.apple.com/legal/privacy/data/en/app-store/",
+    "date_found": "2026-12-13"
+  },
+  {
+    "source_platform": "App Store",
+    "source_url": "https://apps.apple.com/us/app/6745082515?l=es-MX&see-all=reviews&platform=iphone",
+    "card_name": "\u00e2\u0080\u008eCrypto &amp; Bitcoin Wallet: Rizon - Calificaciones y rese\u00c3\u00b1as",
+    "card_type": "Unknown",
+    "company_name": "Respuesta del desarrollador",
+    "company_website": "https://apps.apple.com",
+    "notes": "The registration and KYC verification was very quick for me, including getting 2 visa cards quickly. Once i got verified I was able to transfer stable coin ...",
+    "app_store_link": "https://apps.apple.com/us/iphone/today",
+    "terms_conditions_url": "https://www.apple.com/legal/internet-services/",
+    "privacy_policy_url": "https://www.apple.com/legal/privacy/data/en/app-store/",
+    "date_found": "2026-12-13"
+  },
+  {
+    "source_platform": "App Store",
+    "source_url": "https://apps.apple.com/eg/app/figo-global-dollar-card/id6761028040",
+    "card_name": "\u00e2\u0080\u008eFigo - Global Dollar Card App",
+    "card_type": "Prepaid",
+    "company_name": "",
+    "company_website": "https://apps.apple.com",
+    "notes": "Figo is your global dollar card, a USD-denominated prepaid Visa card designed for Africans who are tired of payment declines. Whether you're paying for ...",
+    "app_store_link": "https://apps.apple.com/us/iphone/today",
+    "terms_conditions_url": "https://www.apple.com/legal/internet-services/",
+    "privacy_policy_url": "https://www.apple.com/legal/privacy/data/en/app-store/",
+    "date_found": "2026-12-13"
+  }
+]
