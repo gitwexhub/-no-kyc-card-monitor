@@ -1,0 +1,51 @@
+[
+  {
+    "source_platform": "Web (https://www.genghis.pro \u203a catalog \u203a crypto-prepaid-cards)",
+    "source_url": "https://www.genghis.pro/catalog/crypto-prepaid-cards?srsltid=AY6E960cjqp6xGxBjhwX1kOH2ihkf_uBQJ4NiylzsY-sBRmG9p5aSkaX",
+    "card_name": "Genghis Card",
+    "card_type": "Prepaid",
+    "company_name": "Genghis",
+    "company_website": "https://www.genghis.pro",
+    "notes": "Genghis sells 9 prepaid Visa and Mastercard cards and vouchers, from $5.20, paid with Bitcoin, USDT or 300+ other coins. No KYC at checkout; the card code ...",
+    "terms_conditions_url": "https://www.genghis.pro/terms-conditions",
+    "privacy_policy_url": "https://www.genghis.pro/privacy-policy",
+    "date_found": "2026-12-14"
+  },
+  {
+    "source_platform": "Web (https://www.visa.com \u203a ... \u203a Innovation)",
+    "source_url": "https://www.visa.com/en-us/thought-leadership/innovation/stablecoin-linked-cards-monetize-money-movement",
+    "card_name": "Visa Card",
+    "card_type": "Unknown",
+    "company_name": "Visa",
+    "company_website": "https://www.visa.com",
+    "notes": "Stablecoin-linked cards are connecting crypto and stablecoin wallets directly to Visa's global network, enabling users to spend their stablecoin or crypto ...",
+    "terms_conditions_url": "https://www.visa.com/en-us/legal",
+    "privacy_policy_url": "https://www.visa.com/en-us/legal/global-privacy-notice",
+    "date_found": "2026-12-14"
+  },
+  {
+    "source_platform": "Web (https://finance.yahoo.com \u203a markets \u203a crypto \u203a articles)",
+    "source_url": "https://finance.yahoo.com/markets/crypto/articles/moneygram-just-launched-first-stablecoin-204300600.html",
+    "card_name": "Finance Card",
+    "card_type": "Debit",
+    "company_name": "Finance",
+    "company_website": "https://finance.yahoo.com",
+    "notes": "stablecoins received a fresh injection of legitimacy when payments specialist MoneyGram introduced a new Visa-branded debit card backed by one.",
+    "terms_conditions_url": "https://guce.yahoo.com/terms?locale=en-US",
+    "privacy_policy_url": "https://policies.oath.com/us/en/oath/privacy/adinfo/index.html",
+    "date_found": "2026-12-14"
+  },
+  {
+    "source_platform": "Web (https://www.bitcoin.com \u203a Cards)",
+    "source_url": "https://www.bitcoin.com/cards/reviews/offgrid/",
+    "card_name": "Bitcoin Card",
+    "card_type": "Unknown",
+    "company_name": "Bitcoin",
+    "company_website": "https://www.bitcoin.com",
+    "notes": "No KYC CardsVisa Cards \u00b7 Reviews \u00b7 Crypto ExchangesBest Crypto WalletsCrypto ... Accurate as of 4 November 2026, according to Offgrid's terms and conditions ...",
+    "app_store_link": "https://apps.apple.com/us/app/bitcoin-com-wallet-buy-sell/id1252903728",
+    "play_store_link": "https://play.google.com/store/apps/details?id=com.bitcoin.mwallet",
+    "terms_conditions_url": "https://www.bitcoin.com/legal/user-agreement/",
+    "date_found": "2026-12-14"
+  }
+]
