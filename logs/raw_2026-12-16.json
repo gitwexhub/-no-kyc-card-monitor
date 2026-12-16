@@ -1,0 +1,49 @@
+[
+  {
+    "source_platform": "Web (https://www.genghis.pro \u203a catalog \u203a crypto-prepaid-cards)",
+    "source_url": "https://www.genghis.pro/catalog/crypto-prepaid-cards?srsltid=AY6E962Y2sq2VYkEK54L6Q5JpwsNsN7qx1udxgmwWff7Zw6AkCUfBUh7",
+    "card_name": "Genghis Card",
+    "card_type": "Prepaid",
+    "company_name": "Genghis",
+    "company_website": "https://www.genghis.pro",
+    "notes": "Genghis sells 9 prepaid Visa and Mastercard cards and vouchers, from $5.20, paid with Bitcoin, USDT or 300+ other coins. No KYC at checkout; the card code ...",
+    "terms_conditions_url": "https://www.genghis.pro/terms-conditions",
+    "privacy_policy_url": "https://www.genghis.pro/privacy-policy",
+    "date_found": "2026-12-16"
+  },
+  {
+    "source_platform": "Web (https://www.perfectgift.com \u203a virtual-visa-gift-cards)",
+    "source_url": "https://www.perfectgift.com/virtual-visa-gift-cards?srsltid=AY6E963XXmq6Z7qduKXXS73ui1vc-ZLsQzKlyKrEmbglS_mnj4H_GwzT",
+    "card_name": "Perfectgift Card",
+    "card_type": "Unknown",
+    "company_name": "Perfectgift",
+    "company_website": "https://www.perfectgift.com",
+    "notes": "Physical personalized Visa gift card with greeting card. Printed and shipped same-day for orders placed by 4pm ET (Mon-Sat). | Could not fetch website",
+    "date_found": "2026-12-16"
+  },
+  {
+    "source_platform": "App Store",
+    "source_url": "https://apps.apple.com/zm/app/visa-sponsorship-events-app/id6746535469?platform=ipad",
+    "card_name": "\u00e2\u0080\u008eVisa Sponsorship Events App App",
+    "card_type": "Unknown",
+    "company_name": "",
+    "company_website": "https://apps.apple.com",
+    "notes": "Skip the Paperwork Minimal KYC required to activate your card. You only need to complete full onboarding if you decide to add funds. No more form-filling or ...",
+    "app_store_link": "https://apps.apple.com/us/iphone/today",
+    "terms_conditions_url": "https://www.apple.com/legal/internet-services/",
+    "privacy_policy_url": "https://www.apple.com/legal/privacy/data/en/app-store/",
+    "date_found": "2026-12-16"
+  },
+  {
+    "source_platform": "Web (https://home.kripicard.com \u203a non-kyc-crypto-debit-card)",
+    "source_url": "https://home.kripicard.com/non-kyc-crypto-debit-card",
+    "card_name": "Home Card",
+    "card_type": "Debit/Credit",
+    "company_name": "Home",
+    "company_website": "https://home.kripicard.com",
+    "notes": "... Visa is accepted \u2014 no documents, no credit check. Get Your Card See Pricing. No KYC on basic tier; Funded with USDT; No credit check; Issued in 60 seconds.",
+    "terms_conditions_url": "https://natlawreview.com/press-releases/kripicard-compliance-team-announces-formal-legal-and-compliance-review-post",
+    "privacy_policy_url": "https://home.kripicard.com/privacy-policy",
+    "date_found": "2026-12-16"
+  }
+]
