@@ -1,0 +1,40 @@
+[
+  {
+    "source_platform": "Web (https://home.kripicard.com \u203a crypto-to-credit-card-no-k...)",
+    "source_url": "https://home.kripicard.com/crypto-to-credit-card-no-kyc",
+    "card_name": "Home Card",
+    "card_type": "Credit",
+    "company_name": "Home",
+    "company_website": "https://home.kripicard.com",
+    "notes": "Move crypto to a card with no KYC. Fund with USDT, sign up with just an email and spend anywhere Visa is accepted \u2014 no documents, no credit check.",
+    "terms_conditions_url": "https://natlawreview.com/press-releases/kripicard-compliance-team-announces-formal-legal-and-compliance-review-post",
+    "privacy_policy_url": "https://home.kripicard.com/privacy-policy",
+    "date_found": "2026-12-17"
+  },
+  {
+    "source_platform": "App Store",
+    "source_url": "https://apps.apple.com/us/app/visa-sponsorship-events-app/id6746535469?l=es-MX&platform=ipad",
+    "card_name": "\u00e2\u0080\u008eApp Visa Sponsorship Events App",
+    "card_type": "Unknown",
+    "company_name": "",
+    "company_website": "https://apps.apple.com",
+    "notes": "Skip the Paperwork Minimal KYC required to activate your card. You only need to complete full onboarding if you decide to add funds. No more form-filling or ...",
+    "app_store_link": "https://apps.apple.com/us/iphone/today",
+    "terms_conditions_url": "https://www.apple.com/legal/internet-services/",
+    "privacy_policy_url": "https://www.apple.com/legal/privacy/data/en/app-store/",
+    "date_found": "2026-12-17"
+  },
+  {
+    "source_platform": "App Store",
+    "source_url": "https://apps.apple.com/es/app/tria-crypto-cards/id6745908653?l=en-GB&platform=ipad",
+    "card_name": "\u00e2\u0080\u008eTria: Crypto &amp; Cards App",
+    "card_type": "Unknown",
+    "company_name": "Developer Response",
+    "company_website": "https://apps.apple.com",
+    "notes": "Tria is a self-custody crypto wallet with a Visa card, trading and earning in one app. Join 600,000+ users across 150+ countries who spend and hold crypto ...",
+    "app_store_link": "https://apps.apple.com/us/iphone/today",
+    "terms_conditions_url": "https://www.apple.com/legal/internet-services/",
+    "privacy_policy_url": "https://www.apple.com/legal/privacy/data/en/app-store/",
+    "date_found": "2026-12-17"
+  }
+]
