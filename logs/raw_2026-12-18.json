@@ -1,0 +1,39 @@
+[
+  {
+    "source_platform": "YouTube",
+    "source_url": "https://www.youtube.com/watch?v=U7Gzhi1YZJE",
+    "card_name": "Youtube Card",
+    "card_type": "Virtual",
+    "company_name": "Youtube",
+    "company_website": "https://www.youtube.com",
+    "notes": "... card platform offering dedicated solo Visa and Mastercard cards with zero KYC. ... Virtual Card Without KYC? Create Visa & Mastercard (Step-by- ...",
+    "terms_conditions_url": "https://www.youtube.com/t/terms",
+    "privacy_policy_url": "https://www.youtube.com/t/privacy",
+    "date_found": "2026-12-18"
+  },
+  {
+    "source_platform": "App Store",
+    "source_url": "https://apps.apple.com/at/app/aix-pay-crypto-card-wallet/id6760390460",
+    "card_name": "\u00e2\u0080\u008eAIX Pay: Crypto Card &amp; Wallet\u00e2\u0080\u0091App\u00c2\u00a0\u00e2\u0080\u0093 App\u00c2\u00a0Store",
+    "card_type": "Unknown",
+    "company_name": "",
+    "company_website": "https://apps.apple.com",
+    "notes": "AIX Pay turns USDT, USDC into everyday spending with a Visa card you can use at 175M+ merchants and ATMs. No bank account. No annual fee. No hidden charges. Get ...",
+    "app_store_link": "https://apps.apple.com/us/iphone/today",
+    "terms_conditions_url": "https://apps.apple.com/us/app/google-photos-backup-edit/id962194608",
+    "privacy_policy_url": "https://www.apple.com/legal/privacy/data/en/app-store/",
+    "date_found": "2026-12-18"
+  },
+  {
+    "source_platform": "Web (https://home.kripicard.com \u203a bitcoin-debit-card-no-kyc)",
+    "source_url": "https://home.kripicard.com/bitcoin-debit-card-no-kyc",
+    "card_name": "Home Card",
+    "card_type": "Debit/Credit",
+    "company_name": "Home",
+    "company_website": "https://home.kripicard.com",
+    "notes": "A Bitcoin debit card with no KYC. Fund with BTC, sign up with just an email and spend anywhere Visa is accepted \u2014 no documents, no credit check. Get Your Card ...",
+    "terms_conditions_url": "https://natlawreview.com/press-releases/kripicard-compliance-team-announces-formal-legal-and-compliance-review-post",
+    "privacy_policy_url": "https://home.kripicard.com/privacy-policy",
+    "date_found": "2026-12-18"
+  }
+]
