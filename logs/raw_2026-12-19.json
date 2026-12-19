@@ -1,0 +1,64 @@
+[
+  {
+    "source_platform": "Web (https://icard.com \u203a all-about-virtual-cards)",
+    "source_url": "https://icard.com/en/all-about-virtual-cards",
+    "card_name": "Icard Card",
+    "card_type": "Virtual",
+    "company_name": "Icard",
+    "company_website": "https://icard.com",
+    "notes": "They are payment instruments, usually VISA or Mastercard, that can be used only for distant or online payments, because there is no physical card",
+    "app_store_link": "https://apps.apple.com/bg/app/icard-app/id1322347923",
+    "play_store_link": "https://play.google.com/store/apps/details?id=eu.mobile.icard&hl=en",
+    "terms_conditions_url": "https://icard.com#footer-nav-primary-collapse-7",
+    "privacy_policy_url": "https://icard.com/en/privacy-policy",
+    "date_found": "2026-12-19"
+  },
+  {
+    "source_platform": "Web (https://www.ebay.com \u203a Visa-Cards)",
+    "source_url": "https://www.ebay.com/b/Visa-Cards/bn_7006258266",
+    "card_name": "Ebay Card",
+    "card_type": "Debit",
+    "company_name": "Ebay",
+    "company_website": "https://www.ebay.com",
+    "notes": "Get the best deals on Visa Cards when you shop the largest online selection at eBay.com. VISA DEBIT BANK CARD (k9) Pre-Owned US $10.50 Was: US $15.00 or Best ... | Could not fetch website",
+    "date_found": "2026-12-19"
+  },
+  {
+    "source_platform": "App Store",
+    "source_url": "https://apps.apple.com/py/app/aix-pay-crypto-card-wallet/id6760390460?l=en-GB",
+    "card_name": "\u00e2\u0080\u008eAIX Pay: Crypto Card &amp; Wallet App",
+    "card_type": "Unknown",
+    "company_name": "",
+    "company_website": "https://apps.apple.com",
+    "notes": "AIX Pay turns USDT, USDC, and other stablecoins into everyday spending with a Visa card you can use at 175M+ merchants and ATMs. No bank account. No annual fee.",
+    "app_store_link": "https://apps.apple.com/us/iphone/today",
+    "terms_conditions_url": "https://www.apple.com/legal/internet-services/",
+    "privacy_policy_url": "https://www.apple.com/legal/privacy/data/en/app-store/",
+    "date_found": "2026-12-19"
+  },
+  {
+    "source_platform": "Google Play",
+    "source_url": "https://play.google.com/store/apps/details?id=app.simple.com",
+    "card_name": "Simple: Crypto Wallet, Buy BTC",
+    "card_type": "Virtual",
+    "company_name": "",
+    "company_website": "https://play.google.com",
+    "notes": "Buy crypto with your bank card, swap between networks, send crypto to any address and, in supported countries, pay with a virtual Visa card \u2014 ...",
+    "play_store_link": "https://play.google.com/store/apps/details?id\\u003dcom.elementagames.silverpalace.google\\u0026rdid\\u003dcom.elementagames.silverpalace.google\\u0026feature\\u003dmd\\u0026offerId",
+    "terms_conditions_url": "https://myaccount.google.com/termsofservice",
+    "privacy_policy_url": "https://policies.google.com/privacy",
+    "date_found": "2026-12-19"
+  },
+  {
+    "source_platform": "Web (https://waldenpay.com \u203a no-kyc-virtual-card)",
+    "source_url": "https://waldenpay.com/no-kyc-virtual-card",
+    "card_name": "Waldenpay Card",
+    "card_type": "Virtual",
+    "company_name": "Waldenpay",
+    "company_website": "https://waldenpay.com",
+    "notes": "Get your card \u00b7 WaldenPay; No-KYC Virtual Card. No-KYC Virtual Card. By ... Visa/Mastercard rails at 150M+ merchants worldwide. Who It's For.",
+    "terms_conditions_url": "https://waldenpay.com/terms",
+    "privacy_policy_url": "https://waldenpay.com/privacy",
+    "date_found": "2026-12-19"
+  }
+]
