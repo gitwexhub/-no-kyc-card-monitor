@@ -1,0 +1,41 @@
+[
+  {
+    "source_platform": "App Store",
+    "source_url": "https://apps.apple.com/es/app/ownr-digital-wallet/id1459364947?l=en-GB",
+    "card_name": "\u00e2\u0080\u008eOWNR Digital Wallet App",
+    "card_type": "Unknown",
+    "company_name": "Developer Response",
+    "company_website": "https://apps.apple.com",
+    "notes": "service is fast and secure payment process, no KYC verification, instant email delivery. Manage all crypto and Visa card in a single app, swiftly and simply. ...",
+    "app_store_link": "https://apps.apple.com/us/iphone/today",
+    "terms_conditions_url": "https://apps.apple.com/us/iphone/story/id6825297360",
+    "privacy_policy_url": "https://www.apple.com/legal/privacy/data/en/app-store/",
+    "date_found": "2026-12-21"
+  },
+  {
+    "source_platform": "App Store",
+    "source_url": "https://apps.apple.com/no/app/osmo-money/id1610776134?platform=watch",
+    "card_name": "\u00e2\u0080\u008eOsmo Money App",
+    "card_type": "Unknown",
+    "company_name": "",
+    "company_website": "https://apps.apple.com",
+    "notes": "Get paid from abroad, send money to 40+ countries and spend with your OSMO Visa card, with or without a bank account.",
+    "app_store_link": "https://apps.apple.com/us/iphone/today",
+    "terms_conditions_url": "https://apps.apple.com/us/iphone/story/id6825297360",
+    "privacy_policy_url": "https://www.apple.com/legal/privacy/data/en/app-store/",
+    "date_found": "2026-12-21"
+  },
+  {
+    "source_platform": "Google Play",
+    "source_url": "https://play.google.com/store/apps/details?id=com.anoshield.app",
+    "card_name": "AnoShield - Anonymous Tools",
+    "card_type": "Virtual",
+    "company_name": "",
+    "company_website": "https://play.google.com",
+    "notes": "Create instant Visa & Mastercard virtual cards funded with crypto. \u2713 Pay online anonymously \u2713 No KYC / No ID \u2713 Works worldwide. Perfect ...",
+    "play_store_link": "https://play.google.com/store/apps/details?id\\u003dcom.elementagames.silverpalace.google\\u0026rdid\\u003dcom.elementagames.silverpalace.google\\u0026feature\\u003dmd\\u0026offerId",
+    "terms_conditions_url": "https://myaccount.google.com/termsofservice",
+    "privacy_policy_url": "https://policies.google.com/privacy",
+    "date_found": "2026-12-21"
+  }
+]
